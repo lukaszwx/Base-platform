@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f6fa">
+<meta name="description" content="Base — espaço de gestão personalizável.">
+<title>Base — Gestão</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+<div id="app">
+  <header class="cabecalho-acesso"><a class="marca" href="/" aria-label="Base"><span class="simbolo"><i></i><i></i><i></i></span>base<span class="ponto">.</span></a><button class="botao texto" id="demo-topo" type="button">Abrir demonstração <span data-icone="seta"></span></button></header>
+  <main class="acesso">
+    <section class="visual" aria-label="Prévia do painel">
+      <div class="visual-conteudo">
+        <div class="visual-texto"><h1>Seu negócio.<br>Do seu jeito.</h1><p>Um espaço para organizar, acompanhar e personalizar sua operação.</p></div>
+        <div class="previa-painel" aria-hidden="true">
+          <div class="previa-lateral"><div class="mini-logo"><span class="simbolo"><i></i><i></i><i></i></span> base.</div><div class="mini-nav ativo"><span data-icone="grade"></span> Visão geral</div><div class="mini-nav"><span data-icone="caixa"></span> Catálogo</div><div class="mini-nav"><span data-icone="lista"></span> Pedidos</div><div class="mini-nav"><span data-icone="ajustes"></span> Configurações</div></div>
+          <div class="previa-corpo"><div class="mini-cabecalho"><div><small>Seu espaço</small><strong>Visão geral</strong></div><div class="mini-avatar">B</div></div>
+            <div class="mini-metricas"><div><small>Faturamento</small><strong>R$ 1.480</strong><span>Concluídos</span></div><div><small>Pedidos</small><strong>24</strong><span>Registrados</span></div></div>
+            <div class="mini-grafico"><div><strong>Atendimentos</strong><small>Últimos dias</small></div><div class="mini-barras"><i style="height:30%"></i><i style="height:49%"></i><i style="height:37%"></i><i style="height:66%"></i><i style="height:51%"></i><i style="height:86%"></i><i style="height:71%"></i></div></div>
+            <div class="mini-rodape"><span><i></i> Atendimento 001</span><span>Confirmado</span></div>
+          </div>
+        </div>
+        <div class="visual-rodape"><span data-icone="escudo"></span> Ambiente demonstrativo</div>
+      </div>
+    </section>
+    <section class="area-formulario">
+      <div class="cartao-acesso" id="cartao-acesso">
+        <div class="abas-acesso" role="tablist" aria-label="Tipo de acesso">
+          <button id="aba-entrar" class="aba ativa" role="tab" aria-selected="true" aria-controls="form-acesso" type="button" data-modo="entrar">Entrar</button>
+          <button id="aba-cadastro" class="aba" role="tab" aria-selected="false" aria-controls="form-acesso" type="button" data-modo="cadastro">Criar conta</button>
+        </div>
+        <div class="form-conteudo" id="form-conteudo">
+          <div class="titulo-acesso"><h2 id="titulo-acesso">Bem-vindo de volta.</h2><p id="subtitulo-acesso">Acesse seu espaço de gestão.</p></div>
+          <form id="form-acesso" autocomplete="on">
+            <label for="email">E-mail</label><div class="campo"><span data-icone="email"></span><input type="email" id="email" name="email" placeholder="nome@empresa.com" required autocomplete="email" maxlength="160"></div>
+            <div id="campo-senha" class="campo-senha"><div class="linha-label"><label for="senha">Senha</label><button type="button" class="link" id="esqueceu">Esqueceu a senha?</button></div><div class="campo"><span data-icone="cadeado"></span><input id="senha" type="password" placeholder="Sua senha" name="senha" required autocomplete="current-password" maxlength="128"><button type="button" class="olho" aria-label="Mostrar senha" aria-pressed="false" id="ver-senha"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path class="contorno-olho" d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle class="pupila" cx="12" cy="12" r="3"/><path class="risco-olho" d="m3 3 18 18"/></svg></button></div><small id="dica-senha" hidden>Mínimo de 12 caracteres.</small></div>
+            <p id="mensagem-acesso" class="mensagem" role="status" hidden></p>
+            <button class="botao principal enviar" type="submit" id="enviar-acesso"><span>Entrar</span><span data-icone="seta"></span></button>
+            <button type="button" id="voltar-acesso" class="link voltar" hidden>Voltar para entrar</button>
+          </form>
+        </div>
+        <div class="divisor"><span></span><small>ou explore</small><span></span></div>
+        <button class="botao demonstracao" id="demo-form" type="button"><span data-icone="grade"></span> Experimentar demonstração <span data-icone="seta"></span></button>
+        <p class="nota-acesso" id="nota-auth">Não é necessário criar uma conta para testar.</p>
+      </div>
+      <footer class="rodape-acesso">Base <span></span> Plataforma de gestão</footer>
+    </section>
+  </main>
+</div>
+<div id="notificacao" role="status" class="notificacao" hidden></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
